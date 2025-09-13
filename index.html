@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+  <title>معرض المشاريع البرمجية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <a class="logo" href="">
+      <img src="logo1.png" alt="شعار الشركة">
+    </a>
+    <nav>
+      <!-- صندوق الاختيار المخفي للتحكم بالقائمة -->
+      <input type="checkbox" id="menu-toggle">
+      <!-- زر القائمة -->
+      <label for="menu-toggle" class="nav-tog">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+      <!-- القائمة -->
+      <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#projects">المشاريع</a></li>
+        <li><a href="#technologies">التقنيات</a></li>
+        <li><a href="#about">حولنا</a></li>
+        <li><a href="#testimonials">آراء العملاء</a></li>
+        <li><a href="#contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+    <div class="social">
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-github"></i>    
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-info">
+      <h1 class="hero-title">معرض المشاريع البرمجية</h1>
+      <h2>تطوير - تصميم - ابتكار</h2>
+      <p>
+        نعرض لكم مجموعة متميزة من المشاريع البرمجية المبتكرة التي تم تطويرها باستخدام أحدث التقنيات والأدوات.
+        كل مشروع يعكس الخبرة والإبداع في مجال تطوير البرمجيات والتطبيقات.
+        استكشف مشاريعنا واكتشف كيف يمكن للتكنولوجيا أن تحول الأفكار إلى واقع رقمي مذهل.
+      </p>
+      <div class="social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-github"></i>    
+      </div>
+      <div class="call">
+        <button>استكشف المشاريع</button>
+        <button>تواصل معنا</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="portfolio/portfolio (1).png" alt="مشروع برمجي">
+    </div>
+  </div>
+</section>
+
+<!-- start Projects Section -->
+<section class="projects" id="projects">
+  <div class="container">
+    <h2 class="section-title">مشاريعنا البرمجية</h2>
+    <p class="section-desc">
+      مجموعة متنوعة من المشاريع البرمجية المبتكرة التي تم تطويرها باستخدام أحدث التقنيات.
+      كل مشروع يحمل قصة نجاح وحلول تقنية متقدمة تلبي احتياجات العملاء المختلفة.
+      نفتخر بتقديم حلول برمجية عالية الجودة تواكب التطور التكنولوجي المستمر.
+    </p>
+    
+    <div class="all-projects">
+      
+      <div class="project">
+        <div class="project-image">
+          <img src="portfolio/portfolio (1).jpg" alt="مشروع تطبيق الجوال">
+        </div>
+        <div class="project-info">
+          <h3>تطبيق إدارة المهام</h3>
+          <p>تطبيق جوال متطور لإدارة المهام اليومية مع واجهة مستخدم بديهية وميزات متقدمة للتنظيم والتذكير.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React Native</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Node.js</span>
+          </div>
+          <button class="project-details">عرض التفاصيل</button>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-image">
+          <img src="portfolio/portfolio (2).jpg" alt="موقع تجارة إلكترونية">
+        </div>
+        <div class="project-info">
+          <h3>منصة التجارة الإلكترونية</h3>
+          <p>موقع تجارة إلكترونية شامل مع نظام دفع آمن وإدارة المخزون وتتبع الطلبات.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Express.js</span>
+            <span class="tech-tag">MongoDB</span>
+          </div>
+          <button class="project-details">عرض التفاصيل</button>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-image">
+          <img src="portfolio/portfolio (3).jpg" alt="نظام إدارة المحتوى">
+        </div>
+        <div class="project-info">
+          <h3>نظام إدارة المحتوى</h3>
+          <p>نظام إدارة محتوى متقدم يسمح بإنشاء وتحرير ونشر المحتوى بسهولة مع أدوات تحليل متطورة.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">Laravel</span>
+            <span class="tech-tag">MySQL</span>
+          </div>
+          <button class="project-details">عرض التفاصيل</button>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-image">
+          <img src="portfolio/portfolio (4).jpg" alt="تطبيق الذكاء الاصطناعي">
+        </div>
+        <div class="project-info">
+          <h3>تطبيق الذكاء الاصطناعي</h3>
+          <p>تطبيق ويب يستخدم تقنيات الذكاء الاصطناعي لتحليل البيانات وتقديم توصيات ذكية للمستخدمين.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">TensorFlow</span>
+            <span class="tech-tag">Django</span>
+          </div>
+          <button class="project-details">عرض التفاصيل</button>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-image">
+          <img src="portfolio/portfolio (1).webp" alt="منصة التعلم الإلكتروني">
+        </div>
+        <div class="project-info">
+          <h3>منصة التعلم الإلكتروني</h3>
+          <p>منصة تعليمية تفاعلية تقدم دورات متنوعة مع أدوات تقييم وتتبع التقدم للطلاب والمعلمين.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">Spring Boot</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+          <button class="project-details">عرض التفاصيل</button>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-image">
+          <img src="portfolio/portfolio (2).png" alt="نظام إدارة المستشفيات">
+        </div>
+        <div class="project-info">
+          <h3>نظام إدارة المستشفيات</h3>
+          <p>نظام شامل لإدارة المستشفيات يشمل إدارة المرضى والمواعيد والسجلات الطبية والفواتير.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Flutter</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Cloud Functions</span>
+          </div>
+          <button class="project-details">عرض التفاصيل</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Projects Section -->
+
+<!-- start Technologies Section -->
+<section class="technologies" id="technologies">
+  <div class="container">
+    <h2 class="section-title">التقنيات المستخدمة</h2>
+    <p class="section-desc">
+      نستخدم أحدث التقنيات والأدوات في تطوير مشاريعنا لضمان الجودة والأداء العالي.
+      فريقنا متخصص في مجموعة واسعة من لغات البرمجة والإطارات التقنية المتقدمة.
+    </p>
+    
+    <div class="all-technologies">
+      
+      <div class="technology">
+        <img src="svg/react-2.svg" alt="React">
+        <h3>React</h3>
+        <p>مكتبة JavaScript لبناء واجهات المستخدم التفاعلية</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/angular-icon-1.svg" alt="Angular">
+        <h3>Angular</h3>
+        <p>إطار عمل شامل لتطوير تطبيقات الويب المتقدمة</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/vue-vuejs-javascript-js-framework-svgrepo-com.svg" alt="Vue.js">
+        <h3>Vue.js</h3>
+        <p>إطار عمل تدريجي لبناء واجهات المستخدم</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/python-5 (1).svg" alt="Python">
+        <h3>Python</h3>
+        <p>لغة برمجة قوية للذكاء الاصطناعي وتطوير الويب</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/java-14.svg" alt="Java">
+        <h3>Java</h3>
+        <p>لغة برمجة موثوقة لتطوير التطبيقات المؤسسية</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/flutter.svg" alt="Flutter">
+        <h3>Flutter</h3>
+        <p>إطار عمل لتطوير تطبيقات الجوال متعددة المنصات</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/nestjs.svg" alt="NestJS">
+        <h3>NestJS</h3>
+        <p>إطار عمل Node.js لبناء تطبيقات الخادم القابلة للتوسع</p>
+      </div>
+      
+      <div class="technology">
+        <img src="svg/bootstrap-5-1 (1).svg" alt="Bootstrap">
+        <h3>Bootstrap</h3>
+        <p>إطار عمل CSS للتصميم السريع والمتجاوب</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Technologies Section -->
+
+<!-- Start About us Section -->
+<div class="about-us" id="about">
+  <div class="container">
+    <div class="about-info">
+      <h2>حول معرض المشاريع</h2>
+      <p>
+        نحن فريق من المطورين المتخصصين في إنشاء حلول برمجية مبتكرة ومتطورة.
+        نسعى لتقديم مشاريع تقنية عالية الجودة تلبي احتياجات العصر الرقمي.
+        خبرتنا تمتد عبر مختلف المجالات التقنية من تطوير الويب إلى تطبيقات الجوال والذكاء الاصطناعي.
+        نؤمن بأن التكنولوجيا يجب أن تكون في خدمة الإنسان وتحسين جودة الحياة.
+      </p>
+      <button class="about-call">اكتشف المزيد</button>
+    </div>
+    <div class="about-img">
+      <img src="portfolio/portfolio (1).jpeg" alt="فريق التطوير">
+    </div>
+  </div>
+</div>
+<!-- End About us Section -->
+
+<!-- start Statistics Section -->
+<section class="statistics">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="stat">
+      <h3>50+</h3>
+      <p>مشروع مكتمل</p>
+    </div>
+    <div class="stat">
+      <h3>25+</h3>
+      <p>عميل راضي</p>
+    </div>
+    <div class="stat">
+      <h3>15+</h3>
+      <p>تقنية مستخدمة</p>
+    </div>
+    <div class="stat">
+      <h3>3+</h3>
+      <p>سنوات خبرة</p>
+    </div>
+  </div>
+</section>
+<!-- End Statistics Section -->
+
+<!-- شريط التواصل السفلي الثابت -->
+<div class="contact-bar">
+  <div class="container">
+    <div class="contact-info-bar">
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>+905355201500</span>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-envelope"></i>
+        <span>AbdoMkki@gmai.com</span>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>سوريا - حلب</span>
+      </div>
+    </div>
+    
+    <div class="contact-actions">
+      <a href="https://wa.me/966501234567" class="contact-btn whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        واتساب
+      </a>
+      <a href="mailto:info@projects-portfolio.com" class="contact-btn email">
+        <i class="fa-solid fa-envelope"></i>
+        إيميل
+      </a>
+    </div>
+  </div>
+</div>
+<!-- Start Testimonials Section -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <h2 class="section-title">آراء عملائنا</h2>
+    <p class="section-desc">
+      نفتخر بثقة عملائنا وآرائهم الإيجابية حول مشاريعنا البرمجية.
+      تجاربهم الناجحة معنا تحفزنا على تقديم الأفضل دائماً.
+    </p>
+    
+    <div class="all-testimonials">
+      
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="quote-icon">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+          <p class="testimonial-text">
+            "فريق محترف جداً وتعامل راقي. تم تطوير تطبيق إدارة المهام بجودة عالية وفي الوقت المحدد. 
+            التطبيق سهل الاستخدام ويحتوي على جميع الميزات التي طلبتها."
+          </p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="client-info">
+          <img src="portfolio/portfolio (1).jpeg" alt="أحمد محمد">
+          <div class="client-details">
+            <h4>أحمد محمد</h4>
+            <span>مدير شركة التقنية المتقدمة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="quote-icon">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+          <p class="testimonial-text">
+            "منصة التجارة الإلكترونية التي طوروها لنا فاقت توقعاتي. التصميم رائع والأداء ممتاز. 
+            زادت مبيعاتنا بنسبة 150% خلال الشهر الأول من الإطلاق."
+          </p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="client-info">
+          <img src="portfolio/portfolio (2).jpg" alt="فاطمة العلي">
+          <div class="client-details">
+            <h4>براء عباس</h4>
+            <span>مؤسسة متجر الأناقة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="quote-icon">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+          <p class="testimonial-text">
+            "نظام إدارة المحتوى الذي قاموا بتطويره سهل جداً في الاستخدام ويوفر جميع الأدوات التي نحتاجها. 
+            الدعم الفني ممتاز والاستجابة سريعة."
+          </p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="client-info">
+          <img src="portfolio/portfolio (3).jpg" alt="خالد السعد">
+          <div class="client-details">
+            <h4>خالد السعد</h4>
+            <span>رئيس تحرير مجلة التقنية</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="quote-icon">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+          <p class="testimonial-text">
+            "تطبيق الذكاء الاصطناعي الذي طوروه لنا ثوري حقاً. يوفر تحليلات دقيقة وتوصيات ذكية 
+            ساعدتنا في اتخاذ قرارات أفضل لأعمالنا."
+          </p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="client-info">
+          <img src="portfolio/portfolio (4).jpg" alt="نورا الحربي">
+          <div class="client-details">
+            <h4>محمد مكي</h4>
+            <span>مديرة البيانات - شركة الابتكار</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Testimonials Section -->
+<!-- Footer -->
+<footer id="contact">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>معرض المشاريع البرمجية</h3>
+        <p>نقدم حلول برمجية مبتكرة ومتطورة تواكب أحدث التقنيات في عالم التكنولوجيا.</p>
+        <div class="social-footer">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-linkedin"></i>
+          <i class="fa-brands fa-github"></i>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#projects">المشاريع</a></li>
+          <li><a href="#technologies">التقنيات</a></li>
+          <li><a href="#about">حولنا</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>تواصل معنا</h3>
+        <div class="contact-info">
+          <p><i class="fa-solid fa-envelope"></i> AbdoMkkifo@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i> +966 50 123 4567</p>
+          <p><i class="fa-solid fa-location-dot"></i> حلب, سورية</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2024 معرض المشاريع البرمجية. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
+
